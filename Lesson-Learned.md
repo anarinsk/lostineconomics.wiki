@@ -27,8 +27,7 @@ Welcome to the lostineconomics wiki!
   * 해결책은 `/posting`, `/note` 하위에 이 파일들을 두지 않는 것이다. 
 
 ```{}
-```{r, echo=FALSE}
+THREE{r, echo=FALSE}
 htmltools::includeHTML("../../../html_link/panel_US/FRD_2015_us_iOS.html")
-```
 ```
   * `../`한번 마다 상위디렉토리로 거슬러올라간다. 
